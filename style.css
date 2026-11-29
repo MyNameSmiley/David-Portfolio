@@ -1,0 +1,237 @@
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #1E1B2E;
+    color: #F8F7FF;
+}
+
+/* =========================
+   LAYOUT
+========================= */
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px 0;
+}
+
+/* =========================
+   HEADER / HERO
+========================= */
+
+header {
+    background: linear-gradient(
+        135deg,
+        #4C1D95 0%,
+        #7C3AED 50%,
+        #A78BFA 100%
+    );
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+header h1 {
+    font-size: 4rem;
+    margin-bottom: 10px;
+    text-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+}
+
+header p {
+    font-size: 1.3rem;
+    color: #F3F0FF;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+nav {
+    background-color: #2A243F;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #4C1D95;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav li {
+    margin: 0 15px;
+}
+
+nav a {
+    color: #F8F7FF;
+    text-decoration: none;
+    display: block;
+    padding: 18px 10px;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #C4B5FD;
+}
+
+/* =========================
+   SECTIONS
+========================= */
+
+section {
+    padding: 20px 0;
+}
+
+section h2 {
+    color: #C4B5FD;
+    margin-bottom: 25px;
+    font-size: 2rem;
+}
+
+/* =========================
+   ABOUT
+========================= */
+
+#about p {
+    color: #D6D3E6;
+    font-size: 1.1rem;
+}
+
+/* =========================
+   SKILLS
+========================= */
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.card {
+    background-color: #2A243F;
+    border: 1px solid #8B5CF6;
+    color: #F8F7FF;
+    border-radius: 12px;
+    padding: 15px 25px;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    background-color: #372F52;
+    transform: translateY(-5px);
+}
+
+/* =========================
+   PROJECTS
+========================= */
+
+.project {
+    background-color: #2A243F;
+    border-left: 5px solid #8B5CF6;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 25px;
+    transition: all 0.3s ease;
+}
+
+.project h3 {
+    color: #C4B5FD;
+    margin-bottom: 10px;
+}
+
+.project p {
+    color: #D6D3E6;
+}
+
+.project:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.35);
+}
+
+/* =========================
+   EDUCATION
+========================= */
+
+#education h3 {
+    color: #C4B5FD;
+    margin-top: 15px;
+}
+
+#education p {
+    color: #D6D3E6;
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+#contact p {
+    margin-bottom: 10px;
+}
+
+#contact a {
+    color: #A78BFA;
+    text-decoration: none;
+}
+
+#contact a:hover {
+    color: #C4B5FD;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: #120F1D;
+    color: #A9A5BC;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 80px 20px;
+    }
+
+    header h1 {
+        font-size: 2.5rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav li {
+        margin: 5px 0;
+    }
+
+    section h2 {
+        font-size: 1.75rem;
+    }
+}
